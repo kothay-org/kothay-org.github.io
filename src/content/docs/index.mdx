@@ -1,0 +1,27 @@
+---
+title: Kothay • কোথায়
+description: Get started building your docs site with Starlight.
+template: splash # Remove or comment out this line to display the site sidebar on this page.
+hero:
+  tagline: A CLI+TUI tool for organising files and folders with tags.
+  actions:
+    - text: Get Started
+      link: /getting-started
+      icon: right-arrow
+---
+
+import { CardGrid, Card } from "@astrojs/starlight/components";
+
+## Quick Navigation
+
+<CardGrid stagger>
+  <Card title="CLI Reference" icon="seti:powershell">
+    [Reference for Kothay flags and commands](/cli)
+  </Card>
+  <Card title="TUI Documentation" icon="window">
+    [Learn how to use the interactive TUI](/tui)
+  </Card>
+  <Card title="Changelog" icon="clock">
+    [See recent features, improvements, and release notes](/changelog)
+  </Card>
+</CardGrid>
