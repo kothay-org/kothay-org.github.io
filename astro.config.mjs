@@ -5,6 +5,7 @@ import starlightVersionsPlugin from "starlight-versions";
 
 // https://astro.build/config
 export default defineConfig({
+  site: "https://kothay-org.github.io/",
   integrations: [
     starlight({
       title: "Kothay",
