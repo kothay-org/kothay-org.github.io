@@ -14,6 +14,9 @@ kothay tui
 
 # Open the TUI against a separate database file
 kothay --db=~/kothay_books.db tui
+
+# Or using the KOTHAY_DB environment variable
+env KOTHAY_DB=~/kothay_books.db kothay tui
 ```
 
 ## Tabs
@@ -33,22 +36,23 @@ There are two tabs - [**Index**](/tui/tab-index) and [**Browser**](/tui/tab-brow
 
 ## Global Keybinds
 
-| Key               | Action                              |
-| :---------------- | :---------------------------------- |
-| `Tab`             | Next tab                            |
-| `:`               | Open command mode                   |
-| `?`               | Toggle full/compact help            |
-| `q`               | Quit                                |
-| `Space`           | Toggle selection                    |
-| `c`               | Clear selection in the focused list |
-| `↑` / `k`         | Up                                  |
-| `↓` / `j`         | Down                                |
-| `g` / `home`      | Go to start                         |
-| `G` / `end`       | Go to end                           |
-| `ctrl+u`          | Half page up                        |
-| `ctrl+d`          | Half page down                      |
-| `pgup` / `ctrl+b` | Page up                             |
-| `pgdn` / `ctrl+f` | Page down                           |
+| Key               | Action                                       |
+| :---------------- | :------------------------------------------- |
+| `Tab`             | Next tab                                     |
+| `:`               | Open command mode                            |
+| `?`               | Toggle full/compact help                     |
+| `q`               | Quit                                         |
+| `Space`           | Toggle selection                             |
+| `c`               | Clear selection in the focused list          |
+| `ctrl+a`          | Select all visible items in the focused list |
+| `↑` / `k`         | Up                                           |
+| `↓` / `j`         | Down                                         |
+| `g` / `home`      | Go to start                                  |
+| `G` / `end`       | Go to end                                    |
+| `ctrl+u`          | Half page up                                 |
+| `ctrl+d`          | Half page down                               |
+| `pgup` / `ctrl+b` | Page up                                      |
+| `pgdn` / `ctrl+f` | Page down                                    |
 
 ## Commands
 

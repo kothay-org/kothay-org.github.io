@@ -5,6 +5,18 @@ next: false
 pagefind: false
 ---
 
+## [0.4.0] - 2026-12-28
+
+### Added
+
+- Select all items in lists with `ctrl+a` keybinding.
+- `rename` command for renaming existing tags.
+- `KOTHAY_DB`environment variable to override the default database path.
+
+### Internal
+
+- Normalize tag storage into a dedicated `tags` table with automated migration and pre-migration database backup.
+
 ## [0.3.0] - 2026-12-10
 
 ### Added

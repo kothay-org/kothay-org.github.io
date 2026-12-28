@@ -11,14 +11,18 @@ Usage: kothay <command> [flags]
 
 All commands accept the following flags.
 
-| Flag              | Description                  |
-| :---------------- | :--------------------------- |
-| `-h`, `--help`    | Show context-sensitive help  |
-| `--db=STRING`     | Path to the database file    |
-| `-v`, `--verbose` | Enable verbose output        |
-| `--version`       | Show version number and quit |
+| Flag              | Description                              |
+| :---------------- | :--------------------------------------- |
+| `-h`, `--help`    | Show context-sensitive help              |
+| `--db=STRING`     | Path to the database file (`$KOTHAY_DB`) |
+| `-v`, `--verbose` | Enable verbose output                    |
+| `--version`       | Show version number and quit             |
 
-The default database is stored at `$XDG_DATA/kothay/index.db`.
+The default database is stored at `$XDG_DATA_HOME/kothay/index.db`.
+
+Set the `KOTHAY_DB` environment variable to override the default database path. 
+
+The global `--db` flag takes precedence over both the default database and the environment variable.
 
 ## Tag Behavior
 
@@ -132,6 +136,22 @@ kothay ls Projects/phire/
 kothay ls
 ```
 
+### rename
+
+Rename an existing tag.
+
+```bash
+Usage: kothay rename <old> <new> [flags]
+```
+
+Note that `<old>` must exist and `<new>` must not already exist (case-insensitive); otherwise, the command returns an error.
+
+#### Examples
+
+```bash
+kothay rename Theme/memory Theme/nostalgia
+```
+
 ### tui
 
 Launch interactive TUI.
@@ -163,9 +183,9 @@ Usage: kothay version [flags]
 ```bash
 kothay version
 # Output
-# kothay version 0.3.0
-# Commit:     ae06f257e732165786d9ed3d219528f51e9ce573
-# Built:      2026-12-10T06:43:21Z
+# kothay version 0.4.0
+# Commit:     f2e7741ce41dc72aec713afd3894c77afef58661
+# Built:      2026-12-28T16:42:35Z
 # Go version: go1.27.5
 # OS/Arch:    linux/amd64
 #
