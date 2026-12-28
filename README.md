@@ -2,6 +2,8 @@
 
 [![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
 
+Documentation site for [**Kothay**](https://github.com/shsiddhant/kothay), live at [kothay-org.github.io](https://kothay-org.github.io/).
+
 ## Commands
 
 All commands are run from the root of the project, from a terminal:

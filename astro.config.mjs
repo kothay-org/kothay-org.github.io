@@ -25,7 +25,11 @@ export default defineConfig({
         },
         { label: "Changelog", slug: "changelog" },
       ],
-      plugins: [starlightVersionsPlugin({ versions: [{ slug: "0.3.0" }] })],
+      plugins: [
+        starlightVersionsPlugin({
+          versions: [{ slug: "0.4.0" }, { slug: "0.3.0" }],
+        }),
+      ],
     }),
   ],
 });
